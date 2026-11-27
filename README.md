@@ -1,4 +1,4 @@
-### Hi there, I'm Trần Tuấn Anh 👋
+# Hi there, I'm Trần Tuấn Anh 👋
 
 You can call me **Dawn** or **Krian**.
 
@@ -10,7 +10,7 @@ I'm an Information Technology student at **Nong Lam University** with a strong p
 
 ---
 
-#### 🛠 Tech Stack
+## 🛠 Tech Stack
 
 **Languages**
 
