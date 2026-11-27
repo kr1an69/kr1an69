@@ -1,16 +1,29 @@
-## Hi there 👋
+### Hi there, I'm Trần Tuấn Anh 👋
 
-<!--
-**kr1an69/kr1an69** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+You can call me **Dawn** or **Krian**.
 
-Here are some ideas to get you started:
+I'm an Information Technology student at **Nong Lam University** with a strong passion for computer graphics and interactive experiences. Currently, I'm focusing on game programming and real-time rendering, aiming to become a **Game Developer** or **Shader Developer**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌱 Currently learning: **Game Development**, **Custom Shaders (HLSL)**, and **3D Modeling**
+- 🎯 Goal: Crafting visually compelling games and technical art pipelines
+- 📫 Feel free to reach out if you want to chat about **Game Dev** or **Shaders**!
+
+---
+
+#### 🛠 Tech Stack
+
+**Languages**
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HLSL](https://img.shields.io/badge/HLSL-Shaders-5C2D91?style=flat-square) *(laerning)*
+
+**Engines & Tools**
+![Unity](https://img.shields.io/badge/Unity-100000?style=flat-square&logo=unity&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+![Blender](https://img.shields.io/badge/Blender_(Learning)-F5792A?style=flat-square&logo=blender&logoColor=white) *(laerning)*
+
+---
+*Still learning, still building.*
